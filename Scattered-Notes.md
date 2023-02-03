@@ -63,3 +63,4 @@ Components of a Finished Chapter:
     *All components that are not text (audio/video/REPL) should take NO MORE than 7 minutes to completely interact with (10 minutes total to complete a chapter)
 * "Exploration Pathways": ideas for how to further engage with a chapter's material if the topic is of interest to a learner
 * Links that link *back* into prior posts (keep it circular)
+* Popover comment elements?

@@ -1,16 +1,16 @@
 ## Independent Study Notes ##
 
 Outcome Ideas:
-	- Fill a hole in the Rust community
-	- Put together documentation addressing the question: "Why Rust?"
-		- Could be of *many* different forms--blog, series of REPL activities, memoir-style writing, combination
-		- Think about motivations for writing the langauge (or *any* language)
-		- What was Mozilla's motivation for producing Rust? What's the utility to wheel re-invention?
-		- Human-interest stories
-		- What's the medium?
-	- Memoir of *my* journey to learn Rust (see above remarks for this, too)
-	- Crypto-zombies style Rust on-boarding ramp
-	- Consider the *history* of Rust
+* 	- Fill a hole in the Rust community
+* 	- Put together documentation addressing the question: "Why Rust?"
+* 		- Could be of *many* different forms--blog, series of REPL activities, memoir-style writing, combination
+* 		- Think about motivations for writing the langauge (or *any* language)
+* 		- What was Mozilla's motivation for producing Rust? What's the utility to wheel re-invention?
+* 		- Human-interest stories
+* 		- What's the medium?
+* 	- Memoir of *my* journey to learn Rust (see above remarks for this, too)
+* 	- Crypto-zombies style Rust on-boarding ramp
+* 	- Consider the *history* of Rust
 
 Assorted Inspirations:
 	- Nathan Fielder's "The Rehearsal"

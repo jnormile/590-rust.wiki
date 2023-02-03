@@ -24,7 +24,7 @@ For "Why Rust?":
 * Always ask: what's the motivation for adding this writing to the world
 
 Chapter Path:
-    * Chapter 0: Introduction -- Why *Why*?
+* Chapter 0: Introduction -- Why *Why*?
 * Chapter 1: Why *Start* Programming with Rust? (hello world)
 * Chapter 2: Why *Rust*? (code that errors)
 * Chapter 3: Why Variables? (basic arithmetic)

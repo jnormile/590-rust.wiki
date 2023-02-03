@@ -17,6 +17,9 @@ Assorted Inspirations:
     * The process *is* the product
 * The Beginner's Guide
     * Interactive storytelling
+* Crafting Interpreters
+    * Format/style
+
 
 For "Why Rust?":
 * Look at existing methods to teach Rust -- how well do they / don't they work?

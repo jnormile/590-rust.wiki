@@ -19,9 +19,9 @@ Assorted Inspirations:
     * Interactive storytelling
 
 For "Why Rust?":
-    * Look at existing methods to teach Rust -- how well do they / don't they work?
-    * Look at anecdotes about *trying* to learn Rust -- where are the hang-ups?
-    * Always ask: what's the motivation for adding this writing to the world
+* Look at existing methods to teach Rust -- how well do they / don't they work?
+* Look at anecdotes about *trying* to learn Rust -- where are the hang-ups?
+* Always ask: what's the motivation for adding this writing to the world
 
 Chapter Path:
     * Chapter 0: Introduction -- Why *Why*?
@@ -59,7 +59,3 @@ Components of a Finished Chapter:
     * Also might not be appropriate for *all* chapters; in that case, MUST include an interactive REPL activity
     *All components that are not text (audio/video/REPL) should take NO MORE than 7 minutes to completely interact with (10 minutes total to complete a chapter)
 * "Exploration Pathways": ideas for how to further engage with a chapter's material if the topic is of interest to a learner
-
-LAST WEEK'S TODOS:
-	- Draft out chapter paths
-	- Draft out final form of a single sample chapter (what components are required?)
